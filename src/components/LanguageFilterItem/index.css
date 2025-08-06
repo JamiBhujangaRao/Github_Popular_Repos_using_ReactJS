@@ -1,0 +1,19 @@
+.list-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 10px;
+}
+.language-btn {
+  border: 0;
+  background-color: transparent;
+  color: black;
+}
+.active {
+  border: 1px solid #0284c7;
+  border-radius: 10px;
+  padding: 05px;
+  background-color: transparent;
+  color: #0284c7;
+}
